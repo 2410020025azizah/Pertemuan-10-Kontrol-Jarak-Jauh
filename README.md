@@ -92,8 +92,4 @@ mosquitto_sub -h localhost -t "iot/2410020025/#" -v
 | Kontrol dari luar dashboard | `mosquitto_pub -h localhost -t "iot/2410020025/aktuator/relay" -m "OFF"` | Relay `OFF`, dashboard ikut sinkron |
 | Perintah tidak valid | `mosquitto_pub -h localhost -t "iot/2410020025/aktuator/relay" -m "BLAH"` | Muncul peringatan, status tidak berubah |
 
-## Screenshot
-"D:\KULIAH\SEMESTER 5\PEMROGRAMAN INTERNET OF THINGS\TUGAS\iot\Screenshot dashboard.png"
 
-## Video Demo
-"D:\KULIAH\SEMESTER 5\PEMROGRAMAN INTERNET OF THINGS\TUGAS\iot\Video Demonstrasi Kontrol Jarak Jauh.mp4"
