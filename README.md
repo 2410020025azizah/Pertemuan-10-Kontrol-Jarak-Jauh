@@ -93,9 +93,7 @@ mosquitto_sub -h localhost -t "iot/2410020025/#" -v
 | Perintah tidak valid | `mosquitto_pub -h localhost -t "iot/2410020025/aktuator/relay" -m "BLAH"` | Muncul peringatan, status tidak berubah |
 
 ## Screenshot
-
-![Dashboard](screenshot_dashboard.png)
+"D:\KULIAH\SEMESTER 5\PEMROGRAMAN INTERNET OF THINGS\TUGAS\iot\Screenshot dashboard.png"
 
 ## Video Demo
-
-Lihat `video_demo.mp4`.
+"D:\KULIAH\SEMESTER 5\PEMROGRAMAN INTERNET OF THINGS\TUGAS\iot\Video Demonstrasi Kontrol Jarak Jauh.mp4"
